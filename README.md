@@ -41,6 +41,11 @@ I enjoy building real-world web applications with clean backend architecture, RE
 
 ### 🌐 Web Apps (Laravel + MySQL)
 
+- **Repair CRM**  
+  Web-based CRM for computer repair shops — client management, repair tracking,
+  inventory, PDF invoicing and financial dashboard.  
+  Repo: https://github.com/mihal3w/repair-crm
+  
 - **Старият Бръснаръ (The Old Barber)**  
   Booking / presentation website with server-side business logic, dynamic content and optimized queries.  
   Live: https://www.stariatbrusnar.bg
